@@ -70,18 +70,18 @@ Click on 'Confirm' button to finalise the registration message.
 
 ![regselect_completed](https://github.com/abin-raj/Easy-Manager/assets/36564427/51f24cc6-d01b-421f-bff4-fdc25dcf2fcd)
 
-## 4. Do's and Dont's
+# 4. Do's and Dont's
 
 1. Do **NOT** delete these roles and channels as bot requires them for working
 2. You can add new channels/roles into the newly created tournament category like announcement channel, voice support channel, etc.
 3. Share the registration message format with the participants so that they can register properly.
 
-## 5. Next Steps
+# 5. Next Steps
 
 1. Setup a welcome message for users joining the server during this tournament time [link here]
 2. Manually change the channel permissions (team registration or SS verification channel) during the registration start time so that everyone can access the channels
 
-## 6. Registration completion
+# 6. Registration completion
 
 Once the registration is completed or when admins are planning to stop further registration, run the following command to inform the bot
 
