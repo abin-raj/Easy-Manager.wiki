@@ -1,0 +1,1 @@
+Made with ❤ from AKEF [ [Web](https://www.akef.in/) | [Discord](https://discord.gg/MJnuaqz) ] & Easy Manager [ [Web](https://www.akef.in/easy-manager/) | [Discord](https://discord.gg/zyQ3emDfFc) ]
