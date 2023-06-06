@@ -15,4 +15,4 @@ Easy Manager is your one stop application to manage and organize your events in 
 	
 It has a web based interface and a discord bot. Web site allows organisers to handle their events on their personal space with all privilages like ban list, creating events, forms, etc. Discord bot handles the same event creation with registration through discord, role assigning, group assignment, point table creation etc.
 
-Visit our [Home page](https://www.akef.in/easy-manager/ )
+Visit our [Home page](https://www.akef.in/easy-manager/) | [Web Dashboard](https://easymanager.akef.in/)
