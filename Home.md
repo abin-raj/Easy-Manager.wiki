@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/f3IsThE.png" width="250">
+<img src="https://i.imgur.com/5igRvoF.png" width="250">
 
 Welcome to the Easy-Manager wiki!
 
