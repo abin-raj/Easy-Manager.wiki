@@ -1,5 +1,3 @@
-# Creating A Tournament
-
 Well the Easy Manager Bot is created to make our life easy by handling various aspects of a tournament. So to get started we need to create a tournament. Lets see how this can be done with Easy Manager.
 
 ## 1. Details Required
