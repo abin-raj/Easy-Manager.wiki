@@ -86,3 +86,5 @@ Click on 'Confirm' button to finalise the registration message.
 Once the registration is completed or when admins are planning to stop further registration, run the following command to inform the bot
 
     /settourneyinprogress
+
+**Note: This action is irreversible. Once done, no new registrations can be accepted anymore**
