@@ -1,0 +1,39 @@
+# Features 
+
+We have one of the most advanced and sought after point table system among tournament managing bots. Some of the features our bot can handle are:
+
+1. Automatic fetching of team names from groups for creating point table
+2. Point table generation from csv
+3. Automatic Points carryover for multiple matches in a single round
+
+With the round promotion feature, you never have to worry about typing a single team name for the point table. Everything is done via buttons and dropdowns 😄.
+
+**Note:** The above feature is available only if you are handling the tournament via our bot, from registration to round stages. The details on how to can be found in this [link]. 
+
+# Sample Point Table
+
+For those of you out there who wants to get a feel of our point table system, we have created a simple command that you guys can use: `em.pt sample`
+
+![pt_sample](https://github.com/abin-raj/Easy-Manager/assets/36564427/988911a2-4a85-4d0f-8802-aa95f078d098)
+
+Choose `Team Position`, `Team Name` and `Finish Points` from the drop down menu and click on `Confirm` button. 
+
+![pt_sample_added](https://github.com/abin-raj/Easy-Manager/assets/36564427/34965dec-a318-4c8e-ad4a-b2b72d04809e)
+
+Repeat this process for the all the teams (or till the teams you want) and click on `Submit`. On the next view, click on 'Print and exit` option. The point table will be sent by the bot on the channel.
+
+> The `Normal`, `Beast` and `God` mode are for increasing the finish points for superhuman teams 😉.
+
+To have your on custom teams on sample point table, run the point table sample command with the teams name separated by commas
+
+    em.pt sample abc,def
+
+![pt_sample_custom_teams](https://github.com/abin-raj/Easy-Manager/assets/36564427/9fee33d4-1dc3-4791-b920-aea7b144c642)
+
+
+The generated sample point tables will be something like this:
+
+![op1](https://github.com/abin-raj/Easy-Manager/assets/36564427/af6b63a8-683e-4508-bcef-834365c6c147)
+![op](https://github.com/abin-raj/Easy-Manager/assets/36564427/7eeb5510-60f3-4cfe-be63-db40c07ce079)
+
+> We have intentionally set the colour like this, for the people who may take advantage of the custom team name feature 😎 
