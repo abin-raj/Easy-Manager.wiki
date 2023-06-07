@@ -45,7 +45,7 @@ The bot will also create roles that are to be assigned to users completing the r
 The permissions for the channel created are as follows:
 
 | Channel | SS verified role | Tournament role | Everyone role |
-| ------------- | ------------- |------------- |------------- |
+| ------------- | :-------------: |:-------------: |:-------------: |
 | SS verification   | x  | x | read only |
 | team registration  | read & write  | x | read only |
 | confirmed teams  | x  | read only | read only |
