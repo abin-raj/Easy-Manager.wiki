@@ -70,7 +70,7 @@ On clicking the submit button, the tournament creation process will be completed
 Since creating the bot and hosting it requires some expenses, we charge a small fee for hosting big tournaments.
 
 | **Tier** | **Slots** | **Rounds** |  **Cost** |
-| -- | --| --| --|
+| :--: | :--: | :--:| :--:|
 | Free | 300 | 2 | Check Discord |
 | Plus | 750 | 4 | Check Discord |
 | Prime | 1250 | 5 | Check Discord |
