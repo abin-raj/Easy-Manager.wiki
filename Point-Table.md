@@ -12,7 +12,7 @@ With the round promotion feature, you never have to worry about typing a single 
 
 # Sample Point Table
 
-For those of you out there who wants to get a feel of our point table system, we have created a simple command that you guys can use: `em.pt sample`
+For those of you out there who wants to get a feel of our point table system, we have created a simple command that you can use: `em.pt sample`
 
 ![pt_sample](https://github.com/abin-raj/Easy-Manager/assets/36564427/988911a2-4a85-4d0f-8802-aa95f078d098)
 
