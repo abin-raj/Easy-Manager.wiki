@@ -23,7 +23,23 @@ For Instagram SS verification, players have to share screenshot from their Insta
 
 ![ss_chnl_desc](https://github.com/abin-raj/Easy-Manager/assets/36564427/21a9c966-d8db-4cb5-99bd-05dbd07cbdfd)
 
-MORE ON THIS LATER...
+From the description, it is clear that we have to get 2 (count) screenshots of Instagram profiles, following the `akefofficial` page. Upload it to the channel and type in the following before sending the screenshots :
+
+    em.insta
+
+![insta_ss_upload](https://github.com/abin-raj/Easy-Manager/assets/36564427/bbbb505d-2508-406b-998c-ad3ceff301ee)
+
+On success, you will get the `Easy Manager Tourney SS verified` role that enables you to send messages in the `team-registration` channel. Additionally, the bot DMs you the registration message format, that you need to fill and paste in the 'team-registration' channel.
+
+![insta_verified](https://github.com/abin-raj/Easy-Manager/assets/36564427/4f6d704e-66e9-4171-8542-c32ca2707667)
+
+![ss_completion](https://github.com/abin-raj/Easy-Manager/assets/36564427/a217b3b4-341a-4021-ac04-1d883770d9e4)
+
+On failure to recognise the Instagram screenshots, the following error message is shown.
+
+![insta_not_follow](https://github.com/abin-raj/Easy-Manager/assets/36564427/cf6abbeb-00fa-40b8-b3f9-b1592f92b8bc)
+
+**We have tested many scenarios and found our bot to handle most cases. In case a valid screenshot is not recognised by the bot, do let us know by sharing the screenshot and we will do the needful to make it more accurate.**
 
 # 2. Team Registration
 
@@ -45,14 +61,16 @@ On successful registration, team leader and the tagged players will get the `Eas
 
 ![tourney_reg](https://github.com/abin-raj/Easy-Manager/assets/36564427/3a50a9e4-b5e4-45ef-871b-814064e06e83)
 
-The successful registration will be mentioned in the `confirmed-teams` channel
+The successful registration will be mentioned in the `confirmed-teams` channel.
 
 ![reg_success](https://github.com/abin-raj/Easy-Manager/assets/36564427/e8be86c7-2b34-400c-861d-102586567708)
 
-The bot also DMs the registration details to the players
+The bot also DMs the registration details to the players.
 
 ![dm_reg_info](https://github.com/abin-raj/Easy-Manager/assets/36564427/28d946f4-f1f6-4b63-95e1-cfde3ff4c58a)
 
+
+**NOTE: the bot sends DM to all tagged players on details related to IDP, slot list, etc. Hence it is advised to always tag the group players while registering for the event.**
 
 If the message format is incorrect or if any of the details required for registering is missing, the bot will DM the player with the correct format.
 
