@@ -8,7 +8,7 @@ We have one of the most advanced and sought after point table system among tourn
 
 With the round promotion feature, you never have to worry about typing a single team name for the point table. Everything is done via buttons and dropdowns 😄.
 
-**Note:** The above feature is available only if you are handling the tournament via our bot, from registration to round stages. The details on how to can be found in this [link]. 
+**Note:** The above features are available only if you are handling the tournament via our bot, from registration to round stages. The details on how to can be found in this [link]. 
 
 # Sample Point Table
 
