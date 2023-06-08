@@ -8,7 +8,7 @@ We have one of the most advanced and sought after point table system among tourn
 
 With the round promotion feature, you never have to worry about typing a single team name or enter points for the point table. Everything is done via buttons and dropdowns 😄.
 
-**Note:** The above features are available only if you are handling the tournament via our bot, from registration to round stages. The details on how to can be found in this [TBD link]. For users looking for just the point table feature, check out [Standalone Point Table](https://github.com/abin-raj/Easy-Manager/wiki/Standalone-Point-Table)
+**Note:** The above features are available only if you are handling the tournament via our bot, from registration to round stages. The details on how to can be found in this [TBD link]. For users looking for just the point table feature, check out [Standalone Point Table](https://github.com/abin-raj/Easy-Manager/wiki/Standalone-Point-Table).
 
 # Sample Point Table
 
