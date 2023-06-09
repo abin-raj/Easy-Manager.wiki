@@ -22,7 +22,7 @@ After making changes in the csv, share it with the bot using this command:
 
     /standalone_pointtable 
 
-> Start typing in `stand` or `pointtable` and you can choose the command from the options shown.
+> Start typing in `/stand` or `/pointtable` and you can choose the command from the options shown.
 
 <img src="https://github.com/abin-raj/Easy-Manager/assets/36564427/3d5c50ad-93da-441f-a083-565f9d25fe8b" width="450">
 <img src="https://github.com/abin-raj/Easy-Manager/assets/36564427/befd1bcc-394d-470d-ad33-1dfe3f1b7718" width="400">
