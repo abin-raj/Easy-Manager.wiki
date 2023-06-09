@@ -26,8 +26,8 @@ Once the changes is done in the csv, share it with the bot using this command:
 
 <br></br>
 
-<img src="https://github.com/abin-raj/Easy-Manager/assets/36564427/3d5c50ad-93da-441f-a083-565f9d25fe8b" width="500">
-<img src="https://github.com/abin-raj/Easy-Manager/assets/36564427/befd1bcc-394d-470d-ad33-1dfe3f1b7718" width="440">
+<img src="https://github.com/abin-raj/Easy-Manager/assets/36564427/3d5c50ad-93da-441f-a083-565f9d25fe8b" width="100">
+<img src="https://github.com/abin-raj/Easy-Manager/assets/36564427/befd1bcc-394d-470d-ad33-1dfe3f1b7718" width="140">
 
 ![spt_hybrid_cmd_res](https://github.com/abin-raj/Easy-Manager/assets/36564427/1b6d3502-d2a3-4af3-80cb-2cc264125d7d)
 
