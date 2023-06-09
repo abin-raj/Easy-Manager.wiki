@@ -12,24 +12,25 @@ With the round promotion feature, you never have to worry about typing a single 
 
 # Sample Point Table
 
-For those of you out there who wants to get a feel of our point table system, we have created a simple command that you can use: `em.pt sample`
+For those of you out there who wants to get a feel of our point table system, we have created a simple command that you can use: `/pointtable_sample`
 
-![pt_sample](https://github.com/abin-raj/Easy-Manager/assets/36564427/988911a2-4a85-4d0f-8802-aa95f078d098)
+> Type in `/pointtable` and choose from the options shown.
+
+![pt_sample_hybrid](https://github.com/abin-raj/Easy-Manager/assets/36564427/7a8430f0-294d-413e-a881-132173f07208)
 
 Choose `Team Position`, `Team Name` and `Finish Points` from the drop down menu and click on `Confirm` button. 
 
-![pt_sample_added](https://github.com/abin-raj/Easy-Manager/assets/36564427/34965dec-a318-4c8e-ad4a-b2b72d04809e)
+![pt_sample_edit_hybrid](https://github.com/abin-raj/Easy-Manager/assets/36564427/1140d507-c6b4-4af0-9382-3cb83a81e03f)
 
 Repeat this process for the all the teams (or till the teams you want) and click on `Submit`. On the next view, click on 'Print and exit` option. The point table will be sent by the bot on the channel.
 
 > The `Normal`, `Beast` and `God` mode are for increasing the finish points for superhuman teams 😉.
 
-To have your on custom teams on sample point table, run the point table sample command with the teams name separated by commas
+To have your on custom teams on sample point table, run the point table sample command with the team name separated by commas.
 
-    em.pt sample abc,def
+![pt_sample_edit_names_hybrid](https://github.com/abin-raj/Easy-Manager/assets/36564427/2f2b9907-c761-4dfa-8be4-231c0ceecaa6)
 
-![pt_sample_custom_teams](https://github.com/abin-raj/Easy-Manager/assets/36564427/9fee33d4-1dc3-4791-b920-aea7b144c642)
-
+![pt_sample_edit_names_vl_hybrid](https://github.com/abin-raj/Easy-Manager/assets/36564427/88385947-ad24-48f7-adc1-9ca674f6f893)
 
 The generated sample point tables will be something like this:
 
