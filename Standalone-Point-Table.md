@@ -6,7 +6,11 @@ We have made a csv template for filling in the teams and point system details. U
 
 To get the template, just run the command: 
 
-    em.spt txt
+    /pointtable_csv
+
+> Start typing in `csv` or `pointtable` and you can choose the command from the options shown.
+
+![spt_hybrid_txt](https://github.com/abin-raj/Easy-Manager/assets/36564427/acc8dc6c-6b71-4357-84c9-13c28d7b6748)
 
 The csv looks like this : 
 
@@ -16,11 +20,15 @@ The csv looks like this :
 
 Once the changes is done in the csv, share it with the bot using this command:
 
-    em.spt make 
+    /standalone_pointtable 
 
-![spt_make_cmd](https://github.com/abin-raj/Easy-Manager/assets/36564427/2cd7b3a1-5807-476b-82df-bb8a0c35c7d8)
+> Start typing in `stand` or `pointtable` and you can choose the command from the options shown.
 
-![spt_Res](https://github.com/abin-raj/Easy-Manager/assets/36564427/d86e767b-b023-44da-a455-575eab32b2e2)
+<br></br>
+![spt_hybrid_cmd](https://github.com/abin-raj/Easy-Manager/assets/36564427/3d5c50ad-93da-441f-a083-565f9d25fe8b)
+![spt_hybrid_cmd_filled](https://github.com/abin-raj/Easy-Manager/assets/36564427/befd1bcc-394d-470d-ad33-1dfe3f1b7718)
+
+![spt_hybrid_cmd_res](https://github.com/abin-raj/Easy-Manager/assets/36564427/1b6d3502-d2a3-4af3-80cb-2cc264125d7d)
 
 # Default and custom templates
 
