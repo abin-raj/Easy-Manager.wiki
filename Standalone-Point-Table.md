@@ -25,6 +25,7 @@ Once the changes is done in the csv, share it with the bot using this command:
 > Start typing in `stand` or `pointtable` and you can choose the command from the options shown.
 
 <br></br>
+
 ![spt_hybrid_cmd](https://github.com/abin-raj/Easy-Manager/assets/36564427/3d5c50ad-93da-441f-a083-565f9d25fe8b)
 ![spt_hybrid_cmd_filled](https://github.com/abin-raj/Easy-Manager/assets/36564427/befd1bcc-394d-470d-ad33-1dfe3f1b7718)
 
