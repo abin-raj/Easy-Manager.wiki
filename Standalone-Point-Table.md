@@ -33,5 +33,5 @@ After making changes in the csv, share it with the bot using this command:
 
 The feature can work with default templates that we have provided or the cool, custom templates that you have created. Just share it with us during purchase time and we will set it up to be accessible from your discord server.
 
-We provide this feature on a day-to-day basis, meaning it can range from 1 day to weeks or maybe even months! Tt all depends on your use case. Contact us on discord to discuss the pricing that suits you.
+We provide this feature on a day-to-day basis, meaning it can range from 1 day to weeks or maybe even months! It all depends on your use case. Contact us on discord to discuss the pricing that suits you.
 
