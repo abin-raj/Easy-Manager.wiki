@@ -8,7 +8,7 @@ To get the template, just run the command:
 
     /pointtable_csv
 
-> Start typing in `csv` or `pointtable` and you can choose the command from the options shown.
+> Start typing in `/csv` or `/pointtable` and you can choose the command from the options shown.
 
 ![spt_hybrid_txt](https://github.com/abin-raj/Easy-Manager/assets/36564427/acc8dc6c-6b71-4357-84c9-13c28d7b6748)
 
