@@ -1,6 +1,15 @@
-Now that the tournament has completed its registration phase, we take a look at how to handle multiple rounds using Easy Manager Bot. Organisers typically have to handle arranging all teams into groups, handling group swaps between teams, sending out info like IDP, slotlist to each team, handling point table for each group and matches, promoting teams to next round and so on... These are a lot of tasks to handle and needs lot of workforce if we are taking about tournaments having 1000+ teams. Even handling about 300+ registrations will be hard if handled by a single person. Thats where our bot shines. All the above can be done by a single person. Thats right, just type in a couple of commands and bot does all the heavy lifting for you. 
+Now that the tournament has completed its registration phase, we take a look at how to handle multiple rounds using Easy Manager Bot. Organisers typically have to handle a lot of tasks, like:
 
-Dont believe me ? Let me show you then...
+   * Arranging all teams into groups
+   * Handling group swaps between teams
+   * Sending out info like IDP, slotlist to each team
+   * Handling point table for each group and matches 
+   * Promoting teams to next round 
+  and so on... 
+
+These are a lot of tasks to handle and needs lot of workforce if we are taking about tournaments having 1000+ teams. Even handling about 300+ registrations will be hard if done by a single person. That's where our bot shines. All the above can be done by a single person. That's right, just type in a couple of commands and bot does all the heavy lifting for you. 
+
+Don't believe me ? Let me show you then...
 
 # 1. Before we begin
 
@@ -107,4 +116,4 @@ For slots, you replace `n` with `s` followed by the offset number. Eg. if slots 
 > To send out slot list of group 1 players starting from 3, this would look like : `em.r dmslot 1 s3 This is your slot list`
 
 
-Rest in Next page
+With all info send, organisers can now focus on the matches at hand. Once matches are completed, we can work on the point table creation and on round promotion. Details on how to do these using Easy Manager bot can be found in [Handling Rounds Part 2](https://github.com/abin-raj/Easy-Manager/wiki/Part-2)
