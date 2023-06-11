@@ -65,6 +65,8 @@ On clicking the submit button, the tournament creation process will be completed
 
 ![tourney_created](https://github.com/abin-raj/Easy-Manager/assets/36564427/0f972d96-d623-40c3-bfe7-6985bec8da93)
 
+**Keep note of the `tourney id` for the created tournament. We need this in the [next stage](https://github.com/abin-raj/Easy-Manager/wiki/Starting-A-Tournament) to create channels and roles.**
+
 ## Free & Premium Tourneys
 
 Since creating the bot and hosting it requires some expenses, we charge a small fee for hosting big tournaments.
